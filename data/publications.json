@@ -333,10 +333,13 @@
       "id": "gof-propensity-score",
       "title": "A goodness-of-fit test for the logistic propensity score model under nonignorable missing data",
       "authors": ["Manli Cheng", "Yangjianchen Xu", "Qinglong Tian", "Pengfei Li"],
-      "status": "preprint",
+      "status": "forthcoming",
       "year": 2026,
       "date": "2026-04-22",
+      "venue": "Canadian Journal of Statistics",
+      "venue_short": "Can. J. Stat.",
       "arxiv": "2604.21110",
+      "note": "Accepted December 2026; no DOI on Crossref yet. Add doi and set status to online when it appears.",
       "topics": ["missing"]
     },
     {
