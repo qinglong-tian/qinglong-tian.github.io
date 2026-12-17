@@ -1,0 +1,61 @@
+{
+  "name": "Qinglong Tian",
+  "name_native": { "text": "田庆隆", "lang": "zh-Hans" },
+  "role": "Assistant Professor",
+  "department": {
+    "name": "Department of Statistics and Actuarial Science",
+    "url": "https://uwaterloo.ca/statistics-and-actuarial-science/"
+  },
+  "institution": { "name": "University of Waterloo", "url": "https://uwaterloo.ca/" },
+  "location": "Waterloo, Ontario, Canada",
+  "email": "qinglong.tian@uwaterloo.ca",
+  "office": "M3 2107",
+  "url": "https://qinglong-tian.github.io",
+  "description": "Qinglong Tian is an Assistant Professor in the Department of Statistics and Actuarial Science at the University of Waterloo, working on transfer learning, positive-unlabeled learning, semiparametric inference, and reliability.",
+  "portrait": { "src": "assets/img/portrait.jpg", "alt": "Portrait of Qinglong Tian" },
+  "bio": [
+    "I develop statistical methods for learning and inference when data are shifted or incomplete. My work covers transfer learning under distribution shift, positive-unlabeled learning, missing data, and classification with noisy labels, using semiparametric inference, mixture models, and density ratios. I also study prediction intervals and reliability.",
+    "I received my PhD in Statistics from Iowa State University, where my dissertation advisors were William Q. Meeker and Daniel J. Nordman, and my BEc in Statistics from Renmin University of China."
+  ],
+  "profiles": [
+    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=dHTZRgsAAAAJ&hl=en" },
+    { "label": "GitHub", "url": "https://github.com/qinglong-tian" },
+    { "label": "Department profile", "url": "https://uwaterloo.ca/statistics-and-actuarial-science/contacts/qinglong-tian" }
+  ],
+  "research": {
+    "tagline": "Learning and inference with shifted or incomplete data.",
+    "summary": "I develop statistical methods for transfer learning and classification when populations differ or labels are incomplete. My work uses semiparametric inference, mixture models, and density ratios. I also study prediction intervals and reliability.",
+    "themes": [
+      {
+        "id": "transfer",
+        "title": "Transfer learning",
+        "description": "Adapting prediction and inference across populations with label, group-label, open-set, and continuous target shift."
+      },
+      {
+        "id": "pu",
+        "title": "Positive-unlabeled learning",
+        "description": "Estimating and classifying with labeled positives and unlabeled examples, from density-ratio models to in-context learning."
+      },
+      {
+        "id": "semiparametric",
+        "title": "Semiparametric inference",
+        "description": "Using mixture models, density ratios, and empirical likelihood for estimation and uncertainty quantification."
+      },
+      {
+        "id": "diagnostics",
+        "title": "Classification and diagnostics",
+        "description": "Studying classification under noisy labels and ROC analysis when diagnostic reference standards are imperfect."
+      },
+      {
+        "id": "missing",
+        "title": "Missing data",
+        "description": "Developing estimation and model-checking tools when missingness depends on outcomes that are not observed."
+      },
+      {
+        "id": "prediction",
+        "title": "Prediction and reliability",
+        "description": "Constructing prediction intervals for future events and failures, including from heterogeneous reliability data."
+      }
+    ]
+  }
+}

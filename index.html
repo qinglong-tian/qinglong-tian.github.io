@@ -1,379 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Qinglong Tian | Personal Website</title>
-  <meta name="description" content="Qinglong Tian personal website. Content will be updated soon.">
-  <meta name="theme-color" content="#f7f8fb">
-  <meta property="og:title" content="Qinglong Tian | Personal Website">
-  <meta property="og:description" content="Content will be updated soon.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://qinglong-tian.github.io/">
-  <meta name="twitter:card" content="summary">
-  <script>
-    (function () {
-      var stored = localStorage.getItem('theme');
-      if (stored === 'dark') document.documentElement.classList.add('dark');
-    })();
-  </script>
-  <link rel="stylesheet" href="assets/css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qinglong Tian – Statistics and Actuarial Science, University of Waterloo</title>
+<meta name="description" content="Qinglong Tian is an Assistant Professor in the Department of Statistics and Actuarial Science at the University of Waterloo, working on transfer learning, positive-unlabeled learning, semiparametric inference, and reliability.">
+<link rel="canonical" href="https://qinglong-tian.github.io/">
+<meta property="og:title" content="Qinglong Tian – Statistics and Actuarial Science, University of Waterloo">
+<meta property="og:description" content="Qinglong Tian is an Assistant Professor in the Department of Statistics and Actuarial Science at the University of Waterloo, working on transfer learning, positive-unlabeled learning, semiparametric inference, and reliability.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qinglong-tian.github.io/">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/cardo-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/site-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}</script>
+<link rel="stylesheet" href="assets/css/style.css?v=f9b33b90">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap row">
+<a class="row-label site-name" href="./">Qinglong Tian</a>
+<nav class="row-body site-nav" aria-label="Primary">
+<ul>
+<li><a href="./" aria-current="page">Home</a></li>
+<li><a href="research/">Research</a></li>
+<li><a href="publications/">Publications</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<section class="row intro">
+<div class="row-body">
+<h1>Qinglong Tian <span class="name-native" lang="zh-Hans">田庆隆</span></h1>
+<p class="role">Assistant Professor<br>
+<a href="https://uwaterloo.ca/statistics-and-actuarial-science/">Department of Statistics and Actuarial Science</a><br>
+<a href="https://uwaterloo.ca/">University of Waterloo</a></p>
+<p>I develop statistical methods for learning and inference when data are shifted or incomplete. My work covers transfer learning under distribution shift, positive-unlabeled learning, missing data, and classification with noisy labels, using semiparametric inference, mixture models, and density ratios. I also study prediction intervals and reliability.</p>
+<p>I received my PhD in Statistics from Iowa State University, where my dissertation advisors were William Q. Meeker and Daniel J. Nordman, and my BEc in Statistics from Renmin University of China.</p>
+<ul class="inline-links">
+<li><a href="mailto:qinglong.tian@uwaterloo.ca">Email</a></li>
+<li><a href="https://scholar.google.com/citations?user=dHTZRgsAAAAJ&amp;hl=en">Google Scholar</a></li>
+<li><a href="https://github.com/qinglong-tian">GitHub</a></li>
+<li><a href="https://uwaterloo.ca/statistics-and-actuarial-science/contacts/qinglong-tian">Department profile</a></li>
+</ul>
+</div>
+</section>
 
-  <header class="site-header" id="top">
-    <div class="nav-shell">
-      <a href="#hero" class="brand" aria-label="Qinglong Tian home">
-        <span class="brand-mark">QT</span>
-        <span>Qinglong Tian</span>
-      </a>
+<section class="row" id="research" aria-labelledby="research-title">
+<h2 class="row-label" id="research-title">Research interests</h2>
+<div class="row-body">
+<ul class="theme-list"><li><a href="research/#transfer">Transfer learning</a></li><li><a href="research/#pu">Positive-unlabeled learning</a></li><li><a href="research/#semiparametric">Semiparametric inference</a></li><li><a href="research/#diagnostics">Classification and diagnostics</a></li><li><a href="research/#missing">Missing data</a></li><li><a href="research/#prediction">Prediction and reliability</a></li></ul>
+<p class="more"><a href="research/">Research overview</a></p>
+</div>
+</section>
 
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="#research" class="nav-link">Research</a>
-        <a href="#publications" class="nav-link">Publications</a>
-        <a href="#teaching" class="nav-link">Teaching</a>
-        <a href="#service" class="nav-link">Service</a>
-        <a href="#background" class="nav-link">Background</a>
-        <a href="#about" class="nav-link">Personal</a>
-      </nav>
-
-      <div class="nav-actions">
-        <button class="icon-button theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
-          <svg class="moon-icon" aria-hidden="true" viewBox="0 0 24 24">
-            <path d="M21 14.4A8.7 8.7 0 0 1 9.6 3a7 7 0 1 0 11.4 11.4Z"></path>
-          </svg>
-          <svg class="sun-icon" aria-hidden="true" viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="4.5"></circle>
-            <path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"></path>
-          </svg>
-        </button>
-        <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
-
-    <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile navigation">
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#service">Service</a>
-      <a href="#background">Background</a>
-      <a href="#about">Personal</a>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section class="hero section" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <div class="hero-affiliation" role="img" aria-label="University of Waterloo">
-            <img class="waterloo-logo" src="assets/img/uwaterloo-logo.png" alt="" width="400" height="160">
-            <img class="waterloo-logo waterloo-logo-reversed" src="assets/img/uwaterloo-logo-reversed.png" alt="" width="400" height="160">
-          </div>
-          <h1>Qinglong Tian <span>田庆隆</span></h1>
-          <p class="hero-title">Assistant Professor, Department of Statistics and Actuarial Science</p>
-
-          <div class="contact-row" aria-label="Contact links">
-            <a class="button primary" href="mailto:qinglong.tian@uwaterloo.ca">
-              <svg aria-hidden="true" viewBox="0 0 24 24">
-                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
-                <path d="m3.5 7 7.2 5.1a2.2 2.2 0 0 0 2.6 0L20.5 7"></path>
-              </svg>
-              Email
-            </a>
-            <a class="button secondary" href="https://github.com/qinglong-tian" target="_blank" rel="noopener">
-              <svg aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 0 1.6 1.1 1.6 1.1.9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .9-.3 2.8 1a9.6 9.6 0 0 1 5.1 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.3 4.6-4.6 4.9.4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"></path>
-              </svg>
-              GitHub
-            </a>
-            <span class="office-chip">
-              <svg aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M4 21V7l8-4 8 4v14"></path>
-                <path d="M9 21v-7h6v7M7 10h.1M12 10h.1M17 10h.1"></path>
-              </svg>
-              Office: 2107@M3
-            </span>
-          </div>
-        </div>
-
-        <aside class="profile-card reveal reveal-delay-1" aria-label="Profile summary">
-          <div class="profile-orb" role="img" aria-label="Qinglong Tian profile mark">
-            <span>QT</span>
-            <small>田</small>
-          </div>
-          <div>
-            <p class="profile-name">Qinglong Tian</p>
-            <p class="profile-meta">Assistant Professor</p>
-            <p class="profile-meta">Statistics and Actuarial Science</p>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section soft-section" id="research">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Research</p>
-          <h2>Learning and inference with shifted or incomplete data.</h2>
-          <p>
-            I develop statistical methods for transfer learning and classification when
-            populations differ or labels are incomplete. My work uses semiparametric inference,
-            mixture models, and density ratios. I also study prediction intervals and reliability.
-          </p>
-          <a class="research-profile-link" href="https://scholar.google.com/citations?user=dHTZRgsAAAAJ&amp;hl=en" target="_blank" rel="noopener">Explore my work on Google Scholar &rarr;</a>
-        </div>
-
-        <div class="research-grid">
-          <article class="research-card reveal">
-            <span class="card-number">01</span>
-            <h3>Transfer learning</h3>
-            <p>Adapting prediction and inference across populations with label, group-label, open-set, and continuous target shift.</p>
-          </article>
-          <article class="research-card reveal reveal-delay-1">
-            <span class="card-number">02</span>
-            <h3>Positive-unlabeled learning</h3>
-            <p>Estimating and classifying with labeled positives and unlabeled examples, from density-ratio models to in-context learning.</p>
-          </article>
-          <article class="research-card reveal reveal-delay-2">
-            <span class="card-number">03</span>
-            <h3>Semiparametric inference</h3>
-            <p>Using mixture models, density ratios, and empirical likelihood for estimation and uncertainty quantification.</p>
-          </article>
-          <article class="research-card reveal">
-            <span class="card-number">04</span>
-            <h3>Classification and diagnostics</h3>
-            <p>Studying classification under noisy labels and ROC analysis when diagnostic reference standards are imperfect.</p>
-          </article>
-          <article class="research-card reveal reveal-delay-1">
-            <span class="card-number">05</span>
-            <h3>Missing data</h3>
-            <p>Developing estimation and model-checking tools when missingness depends on outcomes that are not observed.</p>
-          </article>
-          <article class="research-card reveal reveal-delay-2">
-            <span class="card-number">06</span>
-            <h3>Prediction and reliability</h3>
-            <p>Constructing prediction intervals for future events and failures, including from heterogeneous reliability data.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="publications">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Publications</p>
-          <h2>Published and forthcoming papers.</h2>
-          <p>Journal and conference publications, including forthcoming papers.</p>
-          <p class="publication-legend"><span aria-hidden="true">*</span> Corresponding author</p>
-        </div>
-
-        <div class="publication-stack" aria-label="Publications grouped by status and year">
-          <section class="publication-year reveal" aria-labelledby="pub-forthcoming">
-            <h3 id="pub-forthcoming">Forthcoming</h3>
-            <article class="publication">
-              <h4><a href="https://arxiv.org/abs/2505.20003" target="_blank" rel="noopener">TabPFN: One Model to Rule Them All?</a></h4>
-              <p>Q Zhang, YS Tan, <strong>Q Tian</strong>, P Li. Accepted by the <em>Journal of the American Statistical Association</em>.</p>
-              <p><a href="https://arxiv.org/pdf/2505.20003" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2505.20003" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://www3.stat.sinica.edu.tw/statistica/fp/SS-2024-0204.html" target="_blank" rel="noopener">Identification and Efficient Estimation in Regression Analysis with Response Missing Not At Random</a></h4>
-              <p><strong>Q Tian</strong>, D Zeng, J Zhao. <em>Statistica Sinica</em> 37(2), forthcoming.</p>
-              <p><a href="https://www3.stat.sinica.edu.tw/preprint/SS-2024-0204_Preprint.pdf" target="_blank" rel="noopener">Journal preprint PDF</a></p>
-            </article>
-          </section>
-
-          <section class="publication-year reveal" aria-labelledby="pub-2026">
-            <h3 id="pub-2026">2026</h3>
-            <article class="publication">
-              <h4><a href="https://academic.oup.com/jrsssb/advance-article-abstract/doi/10.1093/jrsssb/qkag134/8979459" target="_blank" rel="noopener">Semiparametric learning from open-set label shift data</a></h4>
-              <p>S Liu, Y Liu, <strong>Q Tian</strong>, P Li, J Qin. <em>Journal of the Royal Statistical Society Series B: Statistical Methodology</em>, qkag134, published online 22 October 2026.</p>
-              <p><a href="https://academic.oup.com/jrsssb/advance-article-pdf/doi/10.1093/jrsssb/qkag134/72365317/qkag134.pdf" target="_blank" rel="noopener">PDF (subscription)</a> · <a href="https://arxiv.org/abs/2509.14522" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://onlinelibrary.wiley.com/doi/10.1111/sjos.70098" target="_blank" rel="noopener">Transfer Learning Under Group-Label Shift: A Semiparametric Exponential Tilting Approach</a></h4>
-              <p>M Cheng, S Maity, <strong>Q Tian</strong><sup class="corresponding-author" aria-label="corresponding author">*</sup>, P Li. <em>Scandinavian Journal of Statistics</em>, published online 11 October 2026.</p>
-              <p><a href="https://onlinelibrary.wiley.com/doi/pdf/10.1111/sjos.70098" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2509.22268" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag130/8865006" target="_blank" rel="noopener">Modelling positive and unlabelled data with a generalized additive density ratio model</a></h4>
-              <p>P Sang, Y Sun, <strong>Q Tian</strong><sup class="corresponding-author" aria-label="corresponding author">*</sup>, D Zeng, P Li. <em>Journal of the Royal Statistical Society Series B: Statistical Methodology</em>, qkag130, published online 5 October 2026.</p>
-              <p><a href="https://academic.oup.com/jrsssb/advance-article-pdf/doi/10.1093/jrsssb/qkag130/71604252/qkag130.pdf" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2508.12446" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://openreview.net/forum?id=aOKcvMt8xE" target="_blank" rel="noopener">Unsupervised Domain Adaptation for Binary Classification with an Unobservable Source Subpopulation</a></h4>
-              <p>C Ying, J Jin, H Zhang, <strong>Q Tian</strong>, Y Ma, S Li, J Zhao. <em>Transactions on Machine Learning Research</em>, 2026.</p>
-              <p><a href="https://openreview.net/pdf?id=aOKcvMt8xE" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2509.20587" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-          </section>
-
-          <section class="publication-year reveal" aria-labelledby="pub-2025">
-            <h3 id="pub-2025">2025</h3>
-            <article class="publication">
-              <h4><a href="https://www.tandfonline.com/doi/full/10.1080/01621459.2025.2474266" target="_blank" rel="noopener">Positive and unlabeled data: Model, estimation, inference, and classification</a></h4>
-              <p>S Liu, CK Yeh, X Zhang, <strong>Q Tian</strong><sup class="corresponding-author" aria-label="corresponding author">*</sup>, P Li. <em>Journal of the American Statistical Association</em> 120(552), 2547–2558, 2025.</p>
-              <p><a href="https://arxiv.org/abs/2407.09735" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://onlinelibrary.wiley.com/doi/10.1002/sim.70327" target="_blank" rel="noopener">Likelihood-Based Non-Parametric Receiver Operating Characteristic Curve Analysis in the Presence of Imperfect Reference Standard</a></h4>
-              <p>Y Sun, P Sang, <strong>Q Tian</strong>, P Li. <em>Statistics in Medicine</em> 44(28–30), e70327, 2025.</p>
-              <p><a href="https://onlinelibrary.wiley.com/doi/pdf/10.1002/sim.70327" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2502.08569" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://onlinelibrary.wiley.com/doi/10.1002/cjs.70003" target="_blank" rel="noopener">Efficient and model-agnostic parameter estimation under privacy-preserving post-randomization data</a></h4>
-              <p><strong>Q Tian</strong><sup class="corresponding-author" aria-label="corresponding author">*</sup>, J Zhao. <em>Canadian Journal of Statistics</em> 53(3), e70003, 2025.</p>
-              <p><a href="https://onlinelibrary.wiley.com/doi/pdf/10.1002/cjs.70003" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2403.07288" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-          </section>
-
-          <section class="publication-year reveal" aria-labelledby="pub-2024">
-            <h3 id="pub-2024">2024</h3>
-            <article class="publication">
-              <h4><a href="https://www.mdpi.com/2227-7390/12/13/2118" target="_blank" rel="noopener">Joint statistical inference for the area under the ROC curve and Youden index under a Density Ratio Model</a></h4>
-              <p>S Liu, <strong>Q Tian</strong>, Y Liu, P Li. <em>Mathematics</em> 12(13), 2118, 2024.</p>
-              <p><a href="assets/papers/liu-et-al-2024-roc-youden.pdf" target="_blank" rel="noopener">PDF</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://openreview.net/forum?id=KdVvOA00Or" target="_blank" rel="noopener">ReTaSA: A Nonparametric Functional Estimation Approach for Addressing Continuous Target Shift</a></h4>
-              <p>H Kim, X Zhang, J Zhao, <strong>Q Tian</strong><sup class="corresponding-author" aria-label="corresponding author">*</sup>. <em>International Conference on Learning Representations</em>, 2024.</p>
-              <p><a href="https://openreview.net/pdf?id=KdVvOA00Or" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2401.16410" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://onlinelibrary.wiley.com/doi/10.1002/asmb.2752" target="_blank" rel="noopener">Specifying prior distributions in reliability applications</a></h4>
-              <p><strong>Q Tian</strong><sup class="corresponding-author" aria-label="corresponding author">*</sup>, C Lewis-Beck, JB Niemi, WQ Meeker. <em>Applied Stochastic Models in Business and Industry</em> 40(1), 5–62, 2024.</p>
-              <p><a href="https://onlinelibrary.wiley.com/doi/pdf/10.1002/asmb.2752" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2204.06099" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://onlinelibrary.wiley.com/doi/10.1002/asmb.2832" target="_blank" rel="noopener">Rejoinder to “Specifying Prior Distribution in Reliability Applications”</a></h4>
-              <p><strong>Q Tian</strong><sup class="corresponding-author" aria-label="corresponding author">*</sup>, C Lewis-Beck, JB Niemi, WQ Meeker. <em>Applied Stochastic Models in Business and Industry</em> 40(1), 130–143, 2024.</p>
-              <p><a href="https://onlinelibrary.wiley.com/doi/pdf/10.1002/asmb.2832" target="_blank" rel="noopener">PDF</a></p>
-            </article>
-          </section>
-
-          <section class="publication-year reveal" aria-labelledby="pub-2023">
-            <h3 id="pub-2023">2023</h3>
-            <article class="publication">
-              <h4><a href="https://proceedings.mlr.press/v202/tian23a.html" target="_blank" rel="noopener">ELSA: Efficient Label Shift Adaptation through the Lens of Semiparametric Models</a></h4>
-              <p><strong>Q Tian</strong>, X Zhang, J Zhao. <em>International Conference on Machine Learning</em>, PMLR 202, 34120–34142, 2023.</p>
-              <p><a href="assets/papers/tian-zhang-zhao-2023-elsa.pdf" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2305.19123" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-          </section>
-
-          <section class="publication-year reveal" aria-labelledby="pub-2022">
-            <h3 id="pub-2022">2022</h3>
-            <article class="publication">
-              <h4><a href="https://projecteuclid.org/journals/statistical-science/volume-37/issue-4/Methods-to-Compute-Prediction-Intervals--A-Review-and-New/10.1214/21-STS842.full" target="_blank" rel="noopener">Methods to compute prediction intervals: A review and new results</a></h4>
-              <p><strong>Q Tian</strong>, DJ Nordman, WQ Meeker. <em>Statistical Science</em> 37(4), 580–597, 2022.</p>
-              <p><a href="https://par.nsf.gov/servlets/purl/10470880" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2011.03065" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://www.tandfonline.com/doi/full/10.1080/01621459.2020.1850461" target="_blank" rel="noopener">Predicting the number of future events</a></h4>
-              <p><strong>Q Tian</strong><sup class="corresponding-author" aria-label="corresponding author">*</sup>, F Meng, DJ Nordman, WQ Meeker. <em>Journal of the American Statistical Association</em> 117(539), 1296–1310, 2022.</p>
-              <p><a href="https://arxiv.org/abs/2007.08648" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://pubsonline.informs.org/doi/10.1287/ijds.2021.0007" target="_blank" rel="noopener">Constructing Prediction Intervals Using the Likelihood Ratio Statistic</a></h4>
-              <p><strong>Q Tian</strong><sup class="corresponding-author" aria-label="corresponding author">*</sup>, DJ Nordman, WQ Meeker. <em>INFORMS Journal on Data Science</em> 1(1), 63–80, 2022.</p>
-              <p><a href="https://pubsonline.informs.org/doi/epdf/10.1287/ijds.2021.0007" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/abs/2109.13970" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-            <article class="publication">
-              <h4><a href="https://www.tandfonline.com/doi/full/10.1080/00401706.2021.1921036" target="_blank" rel="noopener">Prediction of Future Failures for Heterogeneous Reliability Field Data</a></h4>
-              <p>C Lewis-Beck, <strong>Q Tian</strong>, WQ Meeker. <em>Technometrics</em> 64(1), 125–138, 2022.</p>
-              <p><a href="https://arxiv.org/abs/2011.03140" target="_blank" rel="noopener">arXiv</a></p>
-            </article>
-          </section>
-
-          <section class="publication-year reveal" aria-labelledby="pub-2019">
-            <h3 id="pub-2019">2019</h3>
-            <article class="publication">
-              <h4><a href="https://onlinelibrary.wiley.com/doi/10.1002/asmb.2489" target="_blank" rel="noopener">Using degradation models to assess pipeline life</a></h4>
-              <p><strong>Q Tian</strong><sup class="corresponding-author" aria-label="corresponding author">*</sup>, S Liu, WQ Meeker. <em>Applied Stochastic Models in Business and Industry</em> 35(6), 1411–1430, 2019.</p>
-            </article>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="section soft-section" id="teaching">
-      <div class="container two-column">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Teaching</p>
-          <h2>Teaching content coming soon.</h2>
-        </div>
-        <div class="info-panel reveal reveal-delay-1">
-          <article class="info-card">
-            <h3>Placeholder</h3>
-            <p>Content forthcoming.</p>
-          </article>
-          <article class="info-card">
-            <h3>Placeholder</h3>
-            <p>Content forthcoming.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="service">
-      <div class="container split-grid">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Service</p>
-          <h2>Service content coming soon.</h2>
-        </div>
-        <div class="list-panel reveal reveal-delay-1">
-          <ul class="check-list">
-            <li><strong>Placeholder</strong> — Content forthcoming.</li>
-            <li><strong>Placeholder</strong> — Content forthcoming.</li>
-            <li><strong>Placeholder</strong> — Content forthcoming.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section soft-section" id="background">
-      <div class="container split-grid">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Background</p>
-          <h2>Education.</h2>
-        </div>
-        <div class="timeline reveal reveal-delay-1">
-          <article class="timeline-item">
-            <span>PhD in Statistics</span>
-            <p>Iowa State University<br>Dissertation advisors: William Q. Meeker and Daniel J. Nordman</p>
-          </article>
-          <article class="timeline-item">
-            <span>BEc in Statistics</span>
-            <p>Renmin University of China</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="about">
-      <div class="container">
-        <div class="personal-panel reveal">
-          <p class="eyebrow">Personal</p>
-          <h2>Personal content coming soon.</h2>
-          <p>Content forthcoming.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; 2026 Qinglong Tian</p>
-      <div>
-        <a href="mailto:qinglong.tian@uwaterloo.ca">Email</a>
-        <a href="https://github.com/qinglong-tian" target="_blank" rel="noopener">GitHub</a>
-        <a href="#top">Back to top</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="assets/js/main.js"></script>
+<section class="row" id="publications" aria-labelledby="publications-title">
+<h2 class="row-label" id="publications-title">Selected publications</h2>
+<div class="row-body">
+<ul class="pub-list">
+<li class="pub">
+  <p class="pub-title">TabPFN: One model to rule them all?</p>
+  <p class="pub-authors">Qiong&nbsp;Zhang, Yan&nbsp;Shuo&nbsp;Tan, <strong>Qinglong&nbsp;Tian</strong>, Pengfei&nbsp;Li.</p>
+  <p class="pub-venue"><em>Journal of the American Statistical Association</em>, published online 4&nbsp;December&nbsp;2026.</p>
+  <ul class="pub-links">
+<li><a href="https://doi.org/10.1080/01621459.2026.2763832">Journal</a></li>
+<li><a href="https://arxiv.org/abs/2505.20003">arXiv</a></li>
+<li><a href="https://github.com/qinglong-tian/tabpfn_study">Code</a></li>
+</ul>
+</li>
+<li class="pub">
+  <p class="pub-title">Semiparametric learning from open-set label shift data</p>
+  <p class="pub-authors">Siyan&nbsp;Liu, Yukun&nbsp;Liu, <strong>Qinglong&nbsp;Tian</strong>, Pengfei&nbsp;Li, Jing&nbsp;Qin.</p>
+  <p class="pub-venue"><em>Journal of the Royal Statistical Society Series B: Statistical Methodology</em>, qkag134, published online 22&nbsp;October&nbsp;2026.</p>
+  <ul class="pub-links">
+<li><a href="https://doi.org/10.1093/jrsssb/qkag134">Journal</a></li>
+<li><a href="https://arxiv.org/abs/2509.14522">arXiv</a></li>
+</ul>
+</li>
+<li class="pub">
+  <p class="pub-title">Modelling positive and unlabelled data with a generalized additive density ratio model</p>
+  <p class="pub-authors">Peijun&nbsp;Sang, Yifan&nbsp;Sun, <strong>Qinglong&nbsp;Tian</strong><span class="corresponding" aria-hidden="true">*</span><span class="visually-hidden"> (corresponding author)</span>, Donglin&nbsp;Zeng, Pengfei&nbsp;Li.</p>
+  <p class="pub-venue"><em>Journal of the Royal Statistical Society Series B: Statistical Methodology</em>, qkag130, published online 5&nbsp;October&nbsp;2026.</p>
+  <ul class="pub-links">
+<li><a href="https://doi.org/10.1093/jrsssb/qkag130">Journal</a></li>
+<li><a href="https://arxiv.org/abs/2508.12446">arXiv</a></li>
+</ul>
+</li>
+<li class="pub">
+  <p class="pub-title">Positive and unlabeled data: Model, estimation, inference, and classification</p>
+  <p class="pub-authors">Siyan&nbsp;Liu, Chi-Kuang&nbsp;Yeh, Xin&nbsp;Zhang, <strong>Qinglong&nbsp;Tian</strong><span class="corresponding" aria-hidden="true">*</span><span class="visually-hidden"> (corresponding author)</span>, Pengfei&nbsp;Li.</p>
+  <p class="pub-venue"><em>Journal of the American Statistical Association</em> 120(552), 2547–&#8288;2558, 2025.</p>
+  <ul class="pub-links">
+<li><a href="https://doi.org/10.1080/01621459.2025.2474266">Journal</a></li>
+<li><a href="https://arxiv.org/abs/2407.09735">arXiv</a></li>
+</ul>
+</li>
+<li class="pub">
+  <p class="pub-title">ELSA: Efficient label shift adaptation through the lens of semiparametric models</p>
+  <p class="pub-authors"><strong>Qinglong&nbsp;Tian</strong>, Xin&nbsp;Zhang, Jiwei&nbsp;Zhao.</p>
+  <p class="pub-venue"><em>Proceedings of the 40th International Conference on Machine Learning (ICML)</em>, PMLR&nbsp;202:34120–&#8288;34142, 2023.</p>
+  <ul class="pub-links">
+<li><a href="https://proceedings.mlr.press/v202/tian23a.html">Proceedings</a></li>
+<li><a href="https://openreview.net/forum?id=tCCwr7SmAM">OpenReview</a></li>
+<li><a href="https://arxiv.org/abs/2305.19123">arXiv</a></li>
+<li><a href="assets/papers/tian-zhang-zhao-2023-elsa.pdf">PDF</a></li>
+</ul>
+</li>
+<li class="pub">
+  <p class="pub-title">Predicting the number of future events</p>
+  <p class="pub-authors"><strong>Qinglong&nbsp;Tian</strong><span class="corresponding" aria-hidden="true">*</span><span class="visually-hidden"> (corresponding author)</span>, Fanqi&nbsp;Meng, Daniel&nbsp;J.&nbsp;Nordman, William&nbsp;Q.&nbsp;Meeker.</p>
+  <p class="pub-venue"><em>Journal of the American Statistical Association</em> 117(539), 1296–&#8288;1310, 2022.</p>
+  <ul class="pub-links">
+<li><a href="https://doi.org/10.1080/01621459.2020.1850461">Journal</a></li>
+<li><a href="https://arxiv.org/abs/2007.08648">arXiv</a></li>
+</ul>
+</li>
+</ul>
+<p class="legend"><span aria-hidden="true">*</span> Corresponding author</p>
+<p class="more"><a href="publications/">All publications</a></p>
+</div>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Qinglong Tian", "jobTitle": "Assistant Professor", "email": "mailto:qinglong.tian@uwaterloo.ca", "url": "https://qinglong-tian.github.io/", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Waterloo", "url": "https://uwaterloo.ca/"}, "sameAs": ["https://scholar.google.com/citations?user=dHTZRgsAAAAJ&hl=en", "https://github.com/qinglong-tian", "https://uwaterloo.ca/statistics-and-actuarial-science/contacts/qinglong-tian"], "alternateName": "田庆隆"}</script>
+</main>
+<footer class="site-footer" id="contact">
+<div class="wrap row">
+<h2 class="row-label">Contact</h2>
+<div class="row-body">
+<address>
+<a href="mailto:qinglong.tian@uwaterloo.ca">qinglong.tian@uwaterloo.ca</a><br>
+Office M3 2107<br>
+Department of Statistics and Actuarial Science<br>
+University of Waterloo, Waterloo, Ontario, Canada
+</address>
+<p class="footer-meta"><span>&copy; Qinglong Tian</span>
+<button type="button" class="theme-toggle" data-theme-toggle hidden>Dark theme</button></p>
+</div>
+</div>
+</footer>
+<script src="assets/js/main.js?v=ef228fe3" defer></script>
 </body>
 </html>
