@@ -1,60 +1,75 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Guidance for Claude Code and other coding agents working in this repository.
+
+## What this is
+
+The academic website of Qinglong Tian, served by GitHub Pages from the `main`
+branch at qinglong-tian.github.io. Pushing to `main` publishes the site.
+
+It is a static site with a small generator. `build.py` (Python 3.8+, standard
+library only) reads `data/site.json` and `data/publications.json` and writes
+the HTML pages, which are committed. A `.nojekyll` file tells GitHub Pages to
+serve the files as they are.
 
 ## Commands
 
-No build step required — this is a pure static HTML site.
-
 ```bash
-# Serve locally (any static server works)
-python3 -m http.server 8000
-
-# Or if you have Node.js
-npx serve .
+python3 build.py              # regenerate the pages after editing data/ or build.py
+python3 build.py --check      # fail if committed pages are stale or an internal link is broken
+python3 -m http.server 8000   # preview at http://localhost:8000
 ```
 
-## Architecture
+Run `python3 build.py --check` before committing. There are no other build,
+lint or test commands, and no dependencies to install.
 
-This is a **single-page static HTML site** deployed to **GitHub Pages** (qinglong-tian.github.io). No build step, no framework — just HTML, Tailwind CSS (CDN), and vanilla JS.
+## Rules
 
-### File structure
+- Never edit `index.html`, `research/index.html`, `publications/index.html`,
+  `404.html`, `sitemap.xml` or `robots.txt` by hand. Change the data or
+  `build.py` and rebuild.
+- A paper appears once, in `data/publications.json`. A preprint that is later
+  published stays one entry: update its `status` and add the journal fields.
+  The field reference is in README.md.
+- Do not invent or guess DOIs, arXiv identifiers, volumes, pages or author
+  lists. Check them against the publisher, Crossref, arXiv or OpenReview. Put
+  anything unconfirmed in the entry's `note` field and tell the user.
+- Do not add teaching, service, student or biographical content the user has
+  not supplied.
+- No frameworks, CDNs, analytics or third-party requests. JavaScript is limited
+  to the theme switch in `assets/js/main.js`.
+
+## Structure
 
 ```
-index.html              — Single page with all sections
-assets/
-  css/style.css         — Custom properties (theming), animations, component styles
-  js/main.js            — Dark mode, scroll animations, mobile nav, active link tracking
-  img/                  — Images and photos
+build.py                  generator and link check
+data/site.json            profile, links, research themes
+data/publications.json    all papers
+assets/css/style.css      styles; tokens at the top, sections numbered in the header comment
+assets/js/main.js         light/dark switch (stored in localStorage under "theme")
+assets/fonts/             Cardo and a Source Sans 3 subset ("Site Sans"), WOFF2, with licences
+assets/papers/            hosted PDFs
+demos/column-space/       standalone STAT 332 demo; not linked from the navigation, keep its URL
 ```
 
-### Sections (in order)
-1. **Nav** — Fixed glassmorphism nav with dark/light toggle and mobile hamburger menu
-2. **Hero** — Name, Chinese name, affiliation, contact links, photo
-3. **Research** — Summary with 3 focus area cards (gray background)
-4. **Publications** — Full chronological list with year labels
-5. **Teaching** — Policy cards for undergraduate research and reference letters
-6. **Service & Awards** — Reviewer roles, program committees, education
-7. **About/Personal** — Short bio, interests (gray background)
-8. **Footer** — Copyright, email, GitHub
+Pages: `/` (introduction, research interests, selected publications),
+`/research/` (themes, each with its related papers), `/publications/` (papers
+by year, then preprints). The footer carries the contact details on every
+page. `#research`, `#publications` and `#contact` on the home page are kept so
+links to the earlier single-page site still land somewhere sensible.
 
-### Design system
-- **Colors**: CSS custom properties (`--bg`, `--text`, `--accent`, etc.) with light/dark variants controlled by `.dark` class on `<html>`
-- **Typography**: System font stack (`-apple-system, BlinkMacSystemFont, ...`), tight tracking, large headlines
-- **Animations**: `.reveal` elements observed via IntersectionObserver — fade-in-up with staggered delays (`.reveal-delay-1` through `.reveal-delay-8`)
-- **Dark mode**: Toggle in nav, persisted to `localStorage`, respects `prefers-color-scheme`
-- **Responsive**: Mobile-first, breakpoints at `md` (768px) and `lg` (1024px)
+## Design
 
-### Tailwind
-Tailwind v4 is loaded via CDN in `<head>`. The Tailwind config (dark mode class strategy, font family extension) is set inline before the CDN script loads, along with a blocking script that applies the `dark` class to `<html>` before first paint to prevent a flash of unstyled content (FOUC). Custom colors come from CSS variables — Tailwind classes like `bg-[var(--bg-surface)]` reference them directly.
+The brief is restraint: warm off-white paper, charcoal text, one muted green
+accent, no cards, shadows, gradients, icons or animation.
 
-### JavaScript (vanilla)
-All interactive behavior in `assets/js/main.js`:
-- `toggleTheme()` — global function bound to the theme toggle button
-- IntersectionObserver — reveals `.reveal` elements on scroll
-- Scroll listener — adds `.scrolled` class to nav for border
-- Mobile nav — hamburger toggle with body scroll lock
-- Active section tracking — highlights nav link for visible section
-
-### Legacy Jekyll files
-The `.md` files at root (`index.md`, `research.md`, `teaching.md`, `other.md`) and `_layouts/`, `_includes/`, `_config.yml`, `Gemfile` are from the previous Jekyll-based site. They are no longer used — a `.nojekyll` file tells GitHub Pages to serve the raw HTML directly. These legacy files can be removed.
+- Layout: `.row` is a two-column grid, a label column (`.row-label`) and a
+  reading column (`.row-body`). Navigation, headings, entries and footer all
+  start on the reading column's left edge. Below 40rem the label stacks above
+  its content.
+- Type: Cardo for the name, headings and paper titles; Site Sans for
+  everything else. Body text is 17px with a 36rem measure.
+- Colour and spacing live in custom properties under `:root`; `.dark` on
+  `<html>` overrides the colours. Light is the default.
+- Publication entries are a title, an author line, a venue line and a row of
+  text links. Status is stated in words on the venue line, never as a badge.
