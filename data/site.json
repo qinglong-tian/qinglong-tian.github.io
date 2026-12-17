@@ -12,7 +12,7 @@
   "office": "M3 2107",
   "url": "https://qinglong-tian.github.io",
   "description": "Qinglong Tian is an Assistant Professor in the Department of Statistics and Actuarial Science at the University of Waterloo, working on transfer learning, positive-unlabeled learning, semiparametric inference, and reliability.",
-  "portrait": { "src": "assets/img/portrait.jpg", "alt": "Portrait of Qinglong Tian" },
+  "portrait": { "src": "assets/img/portrait.webp", "alt": "A white cat with a black tail curled into a question mark, walking along the back of a sofa" },
   "bio": [
     "I develop statistical methods for learning and inference when data are shifted or incomplete. My work covers transfer learning under distribution shift, positive-unlabeled learning, missing data, and classification with noisy labels, using semiparametric inference, mixture models, and density ratios. I also study prediction intervals and reliability.",
     "I received my PhD in Statistics from Iowa State University, where my dissertation advisors were William Q. Meeker and Daniel J. Nordman, and my BEc in Statistics from Renmin University of China."
