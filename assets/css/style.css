@@ -711,6 +711,16 @@ em {
   margin-top: 3rem;
 }
 
+.publication-legend {
+  margin-top: 0.45rem;
+  font-size: 0.88rem;
+}
+
+.corresponding-author {
+  color: var(--accent);
+  font-weight: 800;
+}
+
 .publication-year {
   display: grid;
   grid-template-columns: 120px minmax(0, 1fr);
