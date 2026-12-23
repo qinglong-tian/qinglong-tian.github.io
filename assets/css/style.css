@@ -58,14 +58,14 @@
 :root {
   color-scheme: light;
 
-  /* Colour: warm paper, charcoal ink, one muted green. */
-  --paper: #fbfaf7;
-  --ink: #26282a;
-  --ink-soft: #5a5e62;
-  --ink-faint: #9a9c9b;
-  --rule: #e4e1d9;
-  --accent: #2c5545;
-  --accent-strong: #1b382d;
+  /* Colour: neutral white, charcoal ink, one wine red. */
+  --paper: #fcfcfd;
+  --ink: #242428;
+  --ink-soft: #5e5f66;
+  --ink-faint: #9a9aa1;
+  --rule: #e4e4e8;
+  --accent: #8c2638;
+  --accent-strong: #641826;
 
   /* Type: a scholarly serif for names and titles, a plain sans for reading. */
   --serif: "Cardo", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
@@ -89,13 +89,13 @@
 
 .dark {
   color-scheme: dark;
-  --paper: #17191a;
-  --ink: #e8e5de;
-  --ink-soft: #a9a69f;
-  --ink-faint: #6f7274;
-  --rule: #2e3133;
-  --accent: #a3c9b6;
-  --accent-strong: #c9e2d5;
+  --paper: #18181a;
+  --ink: #e8e8ea;
+  --ink-soft: #a6a6ac;
+  --ink-faint: #707076;
+  --rule: #2f2f33;
+  --accent: #eba6b0;
+  --accent-strong: #f5cdd3;
 }
 
 /* 3. Base ----------------------------------------------------------------- */

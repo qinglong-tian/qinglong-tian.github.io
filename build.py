@@ -273,7 +273,7 @@ def page(site, *, path, title, description, main, root, current=None, noindex=Fa
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
-{robots}<meta name="theme-color" content="#fbfaf7">
+{robots}<meta name="theme-color" content="#fcfcfd">
 <link rel="icon" href="{root}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{root}assets/fonts/cardo-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{root}assets/fonts/site-sans-regular.woff2" as="font" type="font/woff2" crossorigin>

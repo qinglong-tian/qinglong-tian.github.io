@@ -60,7 +60,7 @@ links to the earlier single-page site still land somewhere sensible.
 
 ## Design
 
-The brief is restraint: warm off-white paper, charcoal text, one muted green
+The brief is restraint: neutral white paper, charcoal text, one wine-red
 accent, no cards, shadows, gradients, icons or animation.
 
 - Layout: `.row` is a two-column grid, a label column (`.row-label`) and a

@@ -9,7 +9,7 @@
   function render() {
     var dark = root.classList.contains('dark');
     button.textContent = dark ? 'Light theme' : 'Dark theme';
-    if (themeColor) themeColor.setAttribute('content', dark ? '#17191a' : '#fbfaf7');
+    if (themeColor) themeColor.setAttribute('content', dark ? '#18181a' : '#fcfcfd');
   }
 
   button.addEventListener('click', function () {
